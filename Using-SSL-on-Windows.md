@@ -6,6 +6,8 @@ Copy this value and paste it into Notepad.![Certificate Manager](https://github.
 
 ## VERY IMPORTANT
 
+You MUST use certificates installed in the Computer account and not the User account.
+
 When copying from the Certificate Manager window into Notepad, there is often a special character, hidden from view, that is pasted into Notepad, that will cause you trouble.  Be sure to delete the first character in Notepad, backspace to the beginning of the line, and re-type the first character.  Remove all spaces in the thumbprint.
 
 Next, you will need to use the ```netsh``` command to associate the certificate with the port upon which Watson is listening.  
